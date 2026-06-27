@@ -18,12 +18,12 @@ print(f"my school is {input('enter your school name: ')} and I am in year {int(i
 
 #and or with bool
 
-x = 30 and 0
+x = 30 and 5
 print(bool(x))
 
 print(x)
 
-y = 30 or 0
+y = 30 or 5
 print(bool(y))
 
 print(y)

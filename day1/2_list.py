@@ -11,6 +11,8 @@ print(list1[::-1]) # reversed list
 print(list1[1:]) # elements from index 1 to end
 print(list1[:3]) # elements from start to index 2
 print(list1[1:4:2]) # elements from index 1 to 3 with step 2
+list1.append(6) # adding an element to the end of the list
+print(list1)
 
 print("list2 #################################################################")
 
@@ -23,3 +25,10 @@ print(list2[2][0]) # first element of the third sublist
 print("list append #################################################################")
 list2.append([7, 8])
 print(list2)
+list2[0].append(9) # adding an element to the first sublist
+print(list2)
+list2.remove([3, 4]) # removing a sublist
+print(list2)
+
+print( 1 in list1) # check if 1 is in the list
+print( [5, 6] in list2) # check if the sublist [5, 6] is in the list
