@@ -37,3 +37,17 @@ print("joins #################################################################")
 list3 = [1, 2, 3]
 print(", ".join(str(x) for x in list3)) # 'join the elements' of the list with a 'comma separator'
 print (len(list3)) # 'length of the list'
+
+print("list comprehension #################################################################")
+list4 = [x for x in range(1, 6)]
+print(list4)
+details = [x**2 for x in range(1, 6) if x % 2 == 0] # 'list comprehension' with 'if condition'
+print(details)
+
+details = [x**2 if x % 2 == 0 else x**3 for x in range(1, 6)] # 'list comprehension' with 'if else condition'
+print(details)
+
+l1 = ["John", "Jane", "Jim"]
+
+result=[f'actual name is {name}'for name in l1] # 'list comprehension' with 'for loop')
+print(result)
