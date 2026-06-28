@@ -18,6 +18,6 @@ set4 = set1.intersection(set2) # 'intersection' of set1 and set2 ( below also sa
 print(f'Intersection: {set1 & set2}') # 'intersection' of set1 and set2 (value in both set1 and set2)
 print(f'Union: {set1 | set2}') # 'union' of set1 and set2
 set3 = set1 - set2 # set1 but not in set2 'difference' of set1 and set2
-print(f'Difference set1 not in set2: {set3}') # 'difference' of set1 and set2
+print(f'Difference set1 not in set2: {set1 - set2}') # 'difference' of set1 and set2
 print(f'Difference set2 not in set1: {set2 - set1}') # set2 but not in set1 'difference' of set2 and set1
 print(f'Symmetric Difference: {set1 ^ set2}') # 'symmetric difference' of set1 and set2 (elements in either set1 or set2 but not in both)

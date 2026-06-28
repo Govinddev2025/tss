@@ -32,3 +32,8 @@ print(list2)
 
 print( 1 in list1) # check if 1 is in the list
 print( [5, 6] in list2) # check if the sublist [5, 6] is in the list
+
+print("joins #################################################################")
+list3 = [1, 2, 3]
+print(", ".join(str(x) for x in list3)) # 'join the elements' of the list with a 'comma separator'
+print (len(list3)) # 'length of the list'
