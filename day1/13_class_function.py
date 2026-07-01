@@ -26,12 +26,43 @@ for val in stu:
 
 #example of a class in Python
 class Person:
-    def __init__(self, name, age):
+    def __init__(self, name, marks):
         self.name = name
-        self.age = age
+        self.marks = marks
 
     def greet(self):
+        return sum(self.marks)
         print(f"Hello, my name is {self.name} and I am {self.age} years old.")
+    def __str__(self):
+        return f"Person({self.name} : {self.marks})"
 
-person1 = Person("Alice", 30)
-person1.greet()  # Output: Hello, my name is Alice and I am 30 years old.
+for val in stu:
+    object1=Person(val["name"],val["marks"])
+
+print(object1.greet())
+print(object1)  
+
+#explain classmethod
+
+class foo():
+    name = "sjdchbj"
+
+    def kk(self):
+        self.name= "dfvhjv"
+        print(self.name)
+
+    @classmethod
+    def kl(cls):
+        cls.name="raj"
+        print(cls.name)
+
+    @staticmethod
+    def rr():
+        print("this is static method")
+
+
+hh = foo()
+hh.kk()
+foo.kl() #If we need to call the function using class without creating the object @classmethod
+hh.rr()
+
