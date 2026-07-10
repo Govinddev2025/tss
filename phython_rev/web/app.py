@@ -1,3 +1,5 @@
+from os import name
+
 from flask import Flask, render_template, request
 
 app = Flask(__name__)
@@ -17,4 +19,17 @@ def home():
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
 
-#connect to my SQL server
+#connect to MSSSQL server
+
+import pyodbc
+
+connection = pyodbc.connect(
+    'DRIVER={ODBC Driver 17 for SQL Server};'
+    'SERVER=192.168.1.4;'
+    'DATABASE=MSSQL;'
+    'UID=sa;'
+    'PWD=Success@2026'
+)
+
+
+
