@@ -20,3 +20,5 @@ print(dict1)
 
 dict1.pop("city") # remove the key-value pair with the key "city"
 print(dict1)
+
+
