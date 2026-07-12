@@ -1,0 +1,16 @@
+- address:
+    city: Anytown
+    state: CA
+    street: 123 Main St
+    zip: 12345
+  age: 25
+  name: raj
+  occupation: engineer
+- address:
+    city: Othertown
+    state: NY
+    street: 456 Elm St
+    zip: 67890
+  age: 30
+  name: sita
+  occupation: doctor
