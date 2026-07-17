@@ -20,7 +20,7 @@ if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000, debug=True)
 
 #connect to MSSSQL server
-
+'''
 import pyodbc
 
 connection = pyodbc.connect(
@@ -31,5 +31,6 @@ connection = pyodbc.connect(
     'PWD=Success@2026'
 )
 
+'''
 
 
