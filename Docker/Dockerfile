@@ -2,6 +2,8 @@
 
 FROM python:3.8
 WORKDIR /app
-COPY requirements.txt requirements.txt
+COPY templates/ ./templates/
+COPY app.py .
+COPY requirements.txt .
 RUN pip install -r requirements.txt
 CMD ["python", "app.py"]
